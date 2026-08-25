@@ -1,0 +1,10 @@
+site_name: MC-Andes C++ Mechanics Project
+site_description: Documentation template for a C++ computational mechanics project
+theme:
+  name: material
+nav:
+  - Inicio: index.md
+  - Desarrollo: development.md
+plugins:
+  - search
+strict: true
